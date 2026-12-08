@@ -189,74 +189,101 @@ main{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:0 var(--g
    are cropped to fill the frame.
    ============================================================ */
 const CONFIG = {
-  name: "Alex",
-  start: "2025-11-25",
-  end: "2026-11-25",
-  heroTitle: ["One year ago", "today, I met you."],
-  heroLede: "Here's some of what came after. Take it slowly.",
-  memories: [
-    {
-      date: "2025-11-25", layout: "wide",
-      title: "The first hello",
-      text: "You were twenty minutes late and apologised three times. I told you it was fine. It was more than fine. I'd already decided I liked you.",
-      photos: [{ src: "photos/photo-01.jpg", caption: "Where it started", ar: "4/5" }]
-    },
-    {
-      date: "2025-12-06", layout: "quote",
-      title: "The goodbye that took an hour",
-      text: "We said goodnight at the door, then stood outside talking until neither of us could feel our hands. I'd do it again tonight."
-    },
-    {
-      date: "2025-12-31", layout: "pair",
-      title: "New Year's Eve",
-      text: "You started the countdown early, the whole room followed you, and we reached midnight four seconds before the clock did. Nobody minded.",
-      photos: [
-        { src: "photos/photo-02.jpg", caption: "Ten seconds to midnight", ar: "3/4" },
-        { src: "photos/photo-03.jpg", caption: "Five seconds after", ar: "4/5" }
-      ]
-    },
-    {
-      date: "2026-02-07", layout: "right",
-      title: "Snow day",
-      text: "The city shut down, the trains stopped, and you still turned up at my door with two coffees and soaking wet shoes.",
-      photos: [{ src: "photos/photo-04.jpg", caption: "The one time you were early", ar: "3/4" }]
-    },
-    {
-      date: "2026-04-18", layout: "left",
-      title: "The first warm day",
-      text: "You made me sit outside until I admitted it was spring. I admitted it. My teeth were chattering.",
-      photos: [{ src: "photos/photo-05.jpg", caption: "It was not warm", ar: "4/5" }]
-    },
-    {
-      date: "2026-05-30", layout: "quote",
-      title: "The laugh",
-      text: "You said something so ridiculous I had to sit down on the pavement. I've tried telling it to other people. It never works. It's ours."
-    },
-    {
-      date: "2026-07-18", layout: "wide",
-      title: "Wrong train",
-      text: "We got on the wrong train and ended up somewhere neither of us could pronounce. Best day of the whole summer.",
-      photos: [{ src: "photos/photo-06.jpg", caption: "Wherever this was", ar: "4/3" }]
-    },
-    {
-      date: "2026-09-03", layout: "quote",
-      title: "The hard week",
-      text: "Not every day this year was easy. You stayed close on the ones that weren't, and those are the days I think about most."
-    },
-    {
-      date: "2026-10-24", layout: "right",
-      title: "An ordinary evening",
-      text: "Takeaway on the floor and a film we talked over the whole way through. Somewhere around here it stopped feeling new and started feeling like home.",
-      photos: [{ src: "photos/photo-07.jpg", caption: "Takeaway night", ar: "4/5" }]
-    }
-  ],
-  countLabel: "days since the first hello",
+  name: "Trinh",
+  start: "2025-12-09",
+  end: "2026-12-09"
+  heroTitle: ["Vor genau einem Jahr", "am heutigen Tag, habe ich dich kennengelernt."],
+  heroLede: "Hier sind einige Ausschnitte aus dem letzten Jahr, die mir besonders in Erinnerung geblieben sind.",
+  "memories": [
+  {
+    "date": "2025-12-09", "layout": "wide",
+    "title": "Gặp nhau trên HelloTalk",
+    "text": "Em có nhơ cái đầu tiên anh nhắn cho em cái gì không? “Em muốn học tiếng Đức ạ”? Từ lúc đó cái quan hề này bắt đầu.",
+    "photos": [{ "src": "photos/photo-01.jpg", "caption": "Tin nhắn đầu tiên", "ar": "4/5" }]
+  },
+  {
+    "date": "2025-12-10", "layout": "right",
+    "title": "Mới nhắn được vài ngày",
+    "text": "Ta rất nhanh đổi qua lên WhatsApp để nhắn với nhau. À mà nói nhắn là sai, vì ta toàn gửi Voice mà.",
+    "photos": [{ "src": "photos/photo-02.jpg", "caption": "Toàn là voice", "ar": "3/4" }]
+  },
+  {
+    "date": "2025-12-13", "layout": "left",
+    "title": "Ảnh em gửi cho anh",
+    "text": "Ngày này là đầu tiên em gửi ảnh của em cho anh. Đến giờ anh vẫn đang thấy ảnh ấy là ảnh đẹp nhất của em. Vì nhìn tự nhiên nhất.",
+    "photos": [{ "src": "photos/photo-03.jpg", "caption": "Ảnh đẹp nhất của em", "ar": "4/5" }]
+  },
+  {
+    "date": "2025-12-23", "layout": "right",
+    "title": "Hey Babe",
+    "text": "Ngày này là một ngày rất vui. Vì đó là ngày đâu tiên ta gọi điện cho nhau. Để học cái bài hát em thích nghe đó. Lúc ấy em ngại lắm. Anh cũng thế, nhưng em toàn bắt anh che mặt anh.",
+    "photos": [{ "src": "photos/photo-04.jpg", "caption": "Cuộc gọi đầu tiên", "ar": "3/4" }]
+  },
+  {
+    "date": "2026-01-14", "layout": "left",
+    "title": "Đi chơi nói chuyện ít",
+    "text": "Nhớ lúc đó anh đi thăm em gái anh không. Lúc đó nhắn tin được thôi rồi không nói chuyện được nhiều. Khi ấy anh không nói được với em anh thấy thiếu lắm.",
+    "photos": [{ "src": "photos/photo-05.jpg", "caption": "Thăm em gái anh", "ar": "4/5" }]
+  },
+  {
+    "date": "2026-04-16", "layout": "wide",
+    "title": "Yêu em",
+    "text": "Ngày này thì em cũng biết là ngày gì rồi. Đó là ngày em và anh yêu nhau. Ngày yêu đầu tiên và một của nhiều nhiều nhiều ngày.",
+    "photos": [{ "src": "photos/photo-06.jpg", "caption": "Ngày đầu tiên", "ar": "4/5" }]
+  },
+  {
+    "date": "2026-07-30", "layout": "right",
+    "title": "Hẹn gặp nhau",
+    "text": "Đầu là tưởng em rần sang bên Đức rồi. Nhưng sau biết em chưa sang thì anh xác định về Việt Nam với em. Khi đó em cũng cho anh xem một video của Tà Xùa. Hỏi ta đi đó không.",
+    "photos": [{ "src": "photos/photo-07.jpg", "caption": "Tà Xùa", "ar": "4/3" }]
+  },
+  {
+    "date": "2026-08-09", "layout": "left",
+    "title": "Mua đồ cho em",
+    "text": "Ngày đầu tiên anh cho em tiền để em đi mua đồ được. Đầu là mua bim bim ăn uống. Sau này thì mua mỹ phẩm. Mong em không thiểu gì nha.",
+    "photos": [{ "src": "photos/photo-08.jpg", "caption": "Bim bim trước, mỹ phẩm sau", "ar": "1/1" }]
+  },
+  {
+    "date": "2026-10-16", "layout": "wide",
+    "title": "Half a Year",
+    "text": "Nữa năm yêu nhau. Không biết em có nhớ ngày đó không nhưng anh nhớ vì đó là sáu tháng được yêu em rồi. Mặc dù nữa năm cũng chưa lâu, nhưng nữa năm ấy anh vui vui lắm rồi.",
+    "photos": [{ "src": "photos/photo-09.jpg", "caption": "Sáu tháng", "ar": "4/5" }]
+  },
+  {
+    "date": "2026-10-21", "layout": "right",
+    "title": "Tập Makeup",
+    "text": "Ngày đó em tập làm makeup vì lúc đó mua được hết đầy đủ rồi. Anh thì thấy đẹp, nhưng em thì nói không đẹp lắm. Anh thì vẫn thấy lúc đó đẹp, nhưng giờ thì em giỏi hơn nhiều rồi.",
+    "photos": [{ "src": "photos/photo-10.jpg", "caption": "Lần đầu tập makeup", "ar": "3/4" }]
+  },
+  {
+    "date": "2026-11-29", "layout": "pair",
+    "title": "Gặp nhau",
+    "text": "Ước mãi mãi là ngày này đến. Ngày anh và em gặp nhau. Lúc trong máy bay anh sợ không có mạng, không nói chuyện được với em. Nhưng mà may là vẫn không cần tắt cuộc gọi. Đến khi gặp em anh hồi hộp đó. Định ôm em nhưng em không cho. Hỏi buồn một chút. Nhưng sau đó được thơm em là đó là ngày vui nhất trong năm đến đó.",
+    "photos": [
+      { "src": "photos/photo-11.jpg", "caption": "Cuối cùng cũng gặp nhau", "ar": "3/4" },
+      { "src": "photos/photo-12.jpg", "caption": "Ngày vui nhất năm", "ar": "4/5" }
+    ]
+  },
+  {
+    "date": "2026-11-30", "layout": "wide",
+    "title": "Ảnh cùng nhau",
+    "text": "Đây là được một ảnh cùng em rồi. Không cần dùng AI để ghép hai anh em cùng nhau. Anh rất thích ảnh đó ạ. Em thì thích không? Ngại không?",
+    "photos": [{ "src": "photos/photo-13.jpg", "caption": "Ảnh thật, không phải AI", "ar": "4/5" }]
+  },
+  {
+    "date": "2026-12-09", "layout": "left",
+    "title": "Một năm",
+    "text": "Hôm nay là đây một năm ta quen nhau. 236 ngày em và anh đã yêu nhau. Ở Việt Nam với em anh rất thấy vui. Không chán một phút nào hết. Và ngày tiếp theo và tương lai cũng sẽ như vậy.",
+    "photos": [{ "src": "photos/photo-14.jpg", "caption": "Một năm", "ar": "4/5" }]
+  }
+],
+  countLabel: "ngày từ khi anh và em tiếp xúc vơi nhau",
   letter: [
     "A year ago I didn't know your laugh, or how you take your coffee, or that you'd become the first person I want to tell things to.",
     "I don't know what the next year holds. I know I want you in it.",
     "Happy one year, Alex."
   ],
-  sign: "Jamie"
+  sign: "Tuấn Anh"
 };
 </script>
 
